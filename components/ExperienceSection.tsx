@@ -29,6 +29,27 @@ const experiences: {
   tags: ExpTag[];
 }[] = [
   {
+    company: "Pusat Pengembangan SDM Ketenagakerjaan, Kementerian Ketenagakerjaan RI",
+    role: "Public Asset Management Specialist (Intern)",
+    type: "Internship",
+    period: "Nov 2026 – Present",
+    location: "East Jakarta, Indonesia",
+    description: [
+      "Selected for Indonesia's 6-month National Internship Program (Maganghub), Batch 3, Cohort 2, placed at PPSDM, Ministry of Manpower.",
+      "Designed and built a web-based inventory (supplies) management system from database and system design through implementation.",
+      "Designed and built a web-based borrowing and return management system for institutional facilities and infrastructure (sarana dan prasarana).",
+      "Presented the systems to stakeholders and iterated on feedback through revisions.",
+      "Learned state property (BMN) management, recording, and documentation workflows in a government institution.",
+    ],
+    tags: [
+      { label: "Web App Dev",   cat: "api"    },
+      { label: "DB Design",     cat: "db"     },
+      { label: "Asset Mgmt",    cat: "ops"    },
+      { label: "UAT",           cat: "test"   },
+      { label: "Documentation", cat: "collab" },
+    ],
+  },
+  {
     company: "RS UMMI Bogor",
     role: "Backend Developer Internship",
     type: "Internship",
