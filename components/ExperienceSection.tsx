@@ -30,7 +30,7 @@ const experiences: {
 }[] = [
   {
     company: "Pusat Pengembangan SDM Ketenagakerjaan, Kementerian Ketenagakerjaan RI",
-    role: "Public Asset Management Specialist (Intern)",
+    role: "Public Asset Management Specialist",
     type: "Internship",
     period: "Nov 2026 – Present",
     location: "East Jakarta, Indonesia",
@@ -50,8 +50,8 @@ const experiences: {
     ],
   },
   {
-    company: "RS UMMI Bogor",
-    role: "Backend Developer Internship",
+    company: "RS UMMI",
+    role: "Backend Developer",
     type: "Internship",
     period: "Feb 2025 – Jul 2025",
     location: "Bogor, Indonesia",
@@ -72,7 +72,7 @@ const experiences: {
   },
   {
     company: "Robinson Mart, Mall BTM",
-    role: "Staff Warehouse Intern",
+    role: "Staff Warehouse",
     type: "Internship",
     period: "Mar 2021 – May 2022",
     location: "Bogor, Indonesia",
